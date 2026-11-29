@@ -22,7 +22,7 @@ oriental phenotype support community
 
 This includes the identification, extraction, support and eventual recruitment of those with these traits to the group as well as the eastern (phenotype) cultural celebration, pride and confidence, leadership, entrepreneurial hustling, financial wealth management & encouragement of members with the beauty standard of Korean kpop idols and mixed race west east Asian look
 
-Linked subsidiary branch goups include:
+Linked subsidiary branch groups include:
 - HEFAP (Hot eastern femboy asian persuasion)
 - EFA (Eastern Female Aristocracy)
 - ERA scheme (Eastern Relocation Aid)
