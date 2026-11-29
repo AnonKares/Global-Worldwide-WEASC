@@ -81,40 +81,6 @@ use WEASC, Eastern RAAN Society to encourage warfare in southeast asia, and that
 looking groups win and dominate and repopulate for population growth in east asia
 
 
-The ERA Scheme (EasternRelocationAid-Scheme)
-
-The ERA scheme is designed to provide support and aid to eastern asian looking or mixed race eastern asian 
-looking people around
-the world with relocating, learning the language, learn and training for other very useful work skills or 
-general skills, integrating and assimilating to east or southeast asia or rich countries 
-with eastern asian looking people 
-
-The ERA scheme also helps westerners with setting up their own community, clutlural and language assimilation
-in east asia and dominating the continent via political power or business domination
-and many other methods of domination and integration
-
-Target of the ERA scheme:
-- Afghanistan hazaragi people
-- inuit circumpolar people
-- native american people
-- Nepal
-- Myanmar
-- vietname
-- bhutan
-- phillipines
-- Mongolia
-- Laos
-- Cambodia
-- North East India
-
-
-relocation and general aid for the monolid or east Asian appearance and mixed east Asian appearance people
-
-providing aid in language, cultural barriers and in blend in with the country 
-
-making it easier and providing support for east Asian looking people to relocate back to east or south east
-Asia and parts of Asia with east Asian appearances 
-
 making it easy to access blapherostomy eye surgeries 
 
 ensure only white or Europeans that want to help eastern Asia and southeast Asia are the only ones helped out
