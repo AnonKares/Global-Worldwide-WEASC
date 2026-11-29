@@ -12,13 +12,10 @@ eastern phenotype support community /
 
 oriental phenotype support community 
 
-- This is a partnership of mixed race east asian and east asian looking people support network but also ususlly supports western white and middle eastern or south asian white people in the integration and smooth assimilation into eastern asian nations with positivity and alot of support including mental health support, 
-- WEASC advocates for democracy, east Asian phenotype homogeneity and the phenotype assimilation of other races that decide to join
+- This is a partnership of mixed race east asian and east asian looking people support network but also ususlly supports western white and middle eastern, black and brown skinned or south asians in the integration and smooth assimilation into eastern asian nations with positivity and alot of support including mental health support, 
+- WEASC advocates for democracy, east Asian phenotype homogeneity and the smooth phenotype assimilation of other races that decide to join
 
-- WEASC works alongside with eastern RAAN society ( eastern RAAN society accepts every race as long as they follow their transhumanism biohackig guidelines as diversity is the core strength of raan)
-
-
-- A community and international support network for oriental east asian phenotype or mixed east asian people or those that exhibit these genetic phenotype traits 
+- WEASC works with eastern RAAN society ( eastern RAAN society accepts every race as long as they follow their transhumanism biohackig guidelines as diversity is the core strength of raan)
 
 This includes the identification, extraction, support and eventual recruitment of those with these traits to the group as well as the eastern (phenotype) cultural celebration, pride and confidence, leadership, entrepreneurial hustling, financial wealth management & encouragement of members with the beauty standard of Korean kpop idols and mixed race west east Asian look
 
@@ -49,7 +46,10 @@ mainly be based in bhutan, taiwan ROC, China PRC, mongolia, nepal janajati areas
 binary, gender neutrality and advocate for biohacking transhumanism to only be based in east asia and for 
 only biohacking transhumanists to be able to colonise other planets 
 
-A community for only east asian looking people. But all are welcome to chat
+A community for only east asian looking people and an international support network for oriental east asian phenotype or mixed east asian people or those that exhibit these genetic phenotype traits.
+
+But all are welcome to chat
+
 Any form of xenophobia or hate towards other races including in the forms of memes will not be tolerated.
 
 The group encourages homogeneity in eastern Asian countries.
