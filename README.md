@@ -31,13 +31,6 @@ Linked subsidiary branch groups include:
 - eastern phenotype Bengali support party
 - eastern phenotype south east Asia support party
 
-The group aims to currently disrupt the colonisation of other planets by non eastern phenotype people including elon musk working alongside Eastern raan society, TDN, South2Western Company, LFH and other entities to accomplish this goal
-
-Current targets:
-- 8 white blond or brown or red haired or blue eyed European eastern phenotype people
-- 2 black east Asian phenotype people - these will always form a minority ( accounting for less than 2% of the group)
-- 20 dark to light brown east asian people with skin pigmentation that can change if they stay indoors
-- 20 white east Asian phenotype people
 
 
 WEASC (white, eastern, african support community/ white eastern asian support community)
