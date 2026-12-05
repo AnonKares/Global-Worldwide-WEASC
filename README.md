@@ -1,4 +1,5 @@
 # Global/ worldwide WEASC
+(white, eastern, african support community/ white eastern asian support community)
 
 white eastern asian support community (collective)  / 
 
@@ -33,7 +34,7 @@ Linked subsidiary branch groups include:
 
 
 
-WEASC (white, eastern, african support community/ white eastern asian support community)
+WEASC 
 WEASC is a support, networking group for the Eastern asian phenotype. WEASC and Eastern raan society will 
 mainly be based in bhutan, taiwan ROC, China PRC, mongolia, nepal janajati areas, these groups support non 
 binary, gender neutrality and advocate for biohacking transhumanism to only be based in east asia and for 
