@@ -1,3 +1,5 @@
+This github repository will have a website which will link and provide info about the other subsidiaries like the hazara support party and so the hazara support party repository will be deleted
+
 # Global/ worldwide WEASC
 (white, eastern, african support community/ white eastern asian support community)
 
