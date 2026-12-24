@@ -33,7 +33,8 @@ Linked subsidiary branch groups include:
 - ERA scheme (Eastern Relocation Aid)
 - NNESP (Nepal North east india support party)
 - innuit and circumpole support party
-- Hazaragi support party
+- Hazaragi support party https://github.com/AnonKares/Hazara-Support-Party
+
 - eastern phenotype Navajo & native Americans support party
 - eastern phenotype Kazakhstani & Central asian support party
 - eastern phenotype Bengali support party
