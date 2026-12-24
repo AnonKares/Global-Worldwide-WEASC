@@ -1,3 +1,8 @@
+to chat with other eastern Asian phenotype people like hazaragis, Inuit circumpolars, northeast Indian, east Asian looking Indians, Japanese, Chinese, Taiwanese, Korean check the stoat link:
+- https://stt.gg/9PXBFrCT
+
+
+
 This github repository will have a website which will link and provide info about the other subsidiaries like the hazara support party and so the hazara support party repository will be deleted
 
 # Global/ worldwide WEASC
