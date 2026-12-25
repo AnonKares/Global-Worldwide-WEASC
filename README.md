@@ -57,7 +57,7 @@ Any form of xenophobia or hate towards other races including in the forms of mem
 The group encourages homogeneity in eastern Asian countries.
 
 The main languages for communicating are: mandarin & Taiwanese hokkien
-The secondary languages are: English, korean, japanese, thai 
+The secondary languages are: English, korean, japanese, thai, mongolian, bhutanese 
 
 People accepted:
 - east asian looking phenotype people like keanue reaves, elon musk, vladimir putin
